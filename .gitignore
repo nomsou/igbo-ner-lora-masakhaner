@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Model weights & Training Checkpoints (CRITICAL)
+*.pt
+*.bin
+*.safetensors
+checkpoint-*/
+adapter_model.safetensors
+adapter_config.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
